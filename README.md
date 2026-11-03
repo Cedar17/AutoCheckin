@@ -34,3 +34,6 @@
 - 2024-04-11
     - Strage failure. Update  Settings > Secret and variables > Actions > MY_COOKIE
     - Manually restart workflow
+
+ - 2026-11-03
+    - Update GLaDOS cookie and verify PTer cookie validity.  
