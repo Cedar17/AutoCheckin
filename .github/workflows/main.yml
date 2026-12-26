@@ -1,9 +1,6 @@
 name: AutoCheckin
 on:
   workflow_dispatch:
-  schedule:
-    # IMPORTANT: Set cron job in UTC timezone
-    - cron:  '17 23 * * *'
 
 jobs:
   checkin:
